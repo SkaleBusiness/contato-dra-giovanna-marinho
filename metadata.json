@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Giovanna Marinho | Saúde da Mulher",
+  "description": "Atendimento médico voltado à saúde da mulher, autocuidado e bem-estar feminino em Luís Eduardo Magalhães – BA. Entre em contato e agende sua consulta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
